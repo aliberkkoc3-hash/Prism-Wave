@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Arka Plan Yumuşak Akustik Hale (Daire) -->
+    <path
+        android:fillColor="#131320"
+        android:strokeColor="#2A2A40"
+        android:strokeWidth="1.5"
+        android:pathData="M54,26 A28,28 0 1,1 53.99,26 Z" />
+
+    <!-- Kristal Prizma Sol Yüzeyi (Elektrik Mavisi) -->
+    <path
+        android:fillColor="#1A2B56"
+        android:strokeColor="#3A86FF"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M54,30 L34,68 L54,60 Z" />
+
+    <!-- Kristal Prizma Sağ Yüzeyi (Neon Mor) -->
+    <path
+        android:fillColor="#341854"
+        android:strokeColor="#9D4EDD"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M54,30 L74,68 L54,60 Z" />
+
+    <!-- Kristal Prizma Alt Tabanı -->
+    <path
+        android:fillColor="#231D3B"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineJoin="round"
+        android:pathData="M34,68 L54,60 L74,68 L54,75 Z" />
+
+    <!-- Sol Akustik Dalga Çizgileri -->
+    <path
+        android:strokeColor="#3A86FF"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M28,48 Q24,54 28,60" />
+    <path
+        android:strokeColor="#3A86FF"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:pathData="M23,44 Q18,54 23,64" />
+
+    <!-- Sağ Akustik Dalga Çizgileri -->
+    <path
+        android:strokeColor="#9D4EDD"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M80,48 Q84,54 80,60" />
+    <path
+        android:strokeColor="#9D4EDD"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:pathData="M85,44 Q90,54 85,64" />
+</vector>

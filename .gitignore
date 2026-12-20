@@ -1,0 +1,16 @@
+# İmzalama Anahtarları & Hassas Bilgiler (KESİNLİKLE YÜKLENMEMELİ)
+local.properties
+*.jks
+*.keystore
+
+# Android / Gradle Derleme Dosyaları
+*.apk
+*.aab
+.gradle/
+build/
+app/build/
+
+# IDE Dosyaları
+.idea/
+*.iml
+.DS_Store
